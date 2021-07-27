@@ -5,7 +5,3 @@ Have you ever been on Reddit, and drinking a drink? It's annoying, I know, you e
 1. Learn Habits. It will learn how long it takes you to read certain amounts of text.
 2. Be Free. We're doing this for fun, not gain.
 
-**Links:**
-https://www.reddit.com/r/ProjectOccupied/
-https://www.discord.gg/6aQpp8jyYY
-
